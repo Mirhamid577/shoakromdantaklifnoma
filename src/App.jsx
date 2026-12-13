@@ -7,7 +7,6 @@ import Letter from "./components/Letter.jsx";
 import DateSection from "./components/DateSection.jsx";
 import Program from "./components/Program.jsx";
 import Venue from "./components/Venue.jsx";
-import Gallery from "./components/Gallery.jsx";
 import Ending from "./components/Ending.jsx";
 import MusicButton from "./components/MusicButton.jsx";
 import Petals from "./components/Petals.jsx";
@@ -70,7 +69,6 @@ export default function App() {
       <main>
         <Hero data={config} active={active} />
         <Letter data={config} />
-        <Gallery data={config} />
         <DateSection data={config} />
         <Program data={config} />
         <Venue data={config} />

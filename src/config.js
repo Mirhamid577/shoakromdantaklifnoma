@@ -3,12 +3,12 @@
  * "Moviy dantel" shabloni asosida qurilgan.
  */
 export const config = {
-  groomName: "Bekzod",
-  brideName: "Sevara",
+  groomName: "Shoakrom",
+  brideName: "Diyoraxon",
   eventLabel: "Nikoh to‘yi",
   coverEyebrow: "Biz turmush quramiz!",
 
-  date: "2027-06-12",
+  date: "2027-01-12",
   time: "18:00",
 
   heroMessage:
@@ -20,13 +20,13 @@ export const config = {
   invitationSignoff: "Hurmat bilan,",
 
   venue: {
-    name: "“Navro‘z” to‘yxonasi",
-    address: "Toshkent viloyati, Chirchiq shahri",
+    name: "“Asr” to‘yxonasi",
+    address: "Toshkent shahri",
     photo: "/images/moviy/venue.webp",
     yandex:
-      "https://yandex.uz/maps/geo/toshkent/771288885/?ll=69.279737%2C41.311151&z=12",
+      "https://yandex.uz/maps/?text=Asr%20to%27yxonasi%20Toshkent",
     google:
-      "https://www.google.com/maps/search/?api=1&query=Navro%27z%20To%27yxonasi%20Chirchiq",
+      "https://www.google.com/maps/search/?api=1&query=Asr%20To%27yxonasi%20Toshkent",
   },
 
   programTitle: "To‘y tartibi",  program: [
