@@ -69,7 +69,7 @@ export default function DateSection({ data }) {
             <span className="min-w-[84px] text-left">{event.monthName}</span>
           </div>
           <p className="mt-1 font-display text-[11.5px] tracking-[0.24em] text-muted">
-            {event.year} · soat {event.time}
+            {event.time} mehmonlani kutib olish
           </p>
 
           <div className="my-3">

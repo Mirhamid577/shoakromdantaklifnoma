@@ -60,7 +60,7 @@ export default function Venue({ data }) {
       </Reveal>
       <Reveal delay={0.2}>
         <p className="font-display text-xs tracking-[0.2em] text-accent">
-          {event.dotted} · soat {event.time}
+          {event.dotted} ·           {event.time} mehmonlani kutib olish
         </p>
       </Reveal>
 

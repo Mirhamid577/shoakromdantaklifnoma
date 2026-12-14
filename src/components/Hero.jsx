@@ -108,7 +108,7 @@ export default function Hero({ data, active }) {
             </span>
           </div>
           <p className="font-display text-[11px] tracking-[0.22em] text-ink">
-            {event.year} · soat {event.time}
+            {event.time} mehmonlani kutib olish
           </p>
         </motion.div>
       </motion.div>

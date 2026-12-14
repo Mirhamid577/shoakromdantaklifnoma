@@ -32,6 +32,11 @@ export const config = {
   programTitle: "To‘y tartibi",
   program: [
     {
+      time: "18:00",
+      title: "Mehmonlarni kutib olish",
+      note: "",
+    },
+    {
       time: "18:30",
       title: "Kirib kelish",
       note: "Jonli musiqa va iliq tabassumlar",
