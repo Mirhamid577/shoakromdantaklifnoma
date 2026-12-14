@@ -34,7 +34,7 @@ export const config = {
     {
       time: "18:00",
       title: "Mehmonlarni kutib olish",
-      note: "",
+      note: "Intizorlik bilan kutamiz",
     },
     {
       time: "18:30",
