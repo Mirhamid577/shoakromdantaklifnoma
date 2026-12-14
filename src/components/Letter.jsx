@@ -50,9 +50,7 @@ export default function Letter({ data }) {
               {data.invitationSignoff}
             </p>
             <p className="font-script text-[36px] leading-[1.1] text-deep">
-              {data.groomName}{" "}
-              <em className="text-[0.8em] not-italic text-accent">&amp;</em>{" "}
-              {data.brideName}
+              Shotursunovlar oilasi
             </p>
           </div>
 

@@ -6,7 +6,7 @@ export const config = {
   groomName: "Shoakrom",
   brideName: "Diyoraxon",
   eventLabel: "Nikoh to‘yi",
-  coverEyebrow: "Biz turmush quramiz!",
+  coverEyebrow: "",
 
   date: "2027-01-12",
   time: "18:00",
@@ -29,31 +29,22 @@ export const config = {
       "https://www.google.com/maps/search/?api=1&query=Asr%20To%27yxonasi%20Toshkent",
   },
 
-  programTitle: "To‘y tartibi",  program: [
+  programTitle: "To‘y tartibi",
+  program: [
     {
-      time: "18:00",
-      title: "Mehmonlarni kutib olish",
+      time: "18:30",
+      title: "Kirib kelish",
       note: "Jonli musiqa va iliq tabassumlar",
     },
     {
       time: "19:00",
-      title: "Kelin-kuyovning kirib kelishi",
-      note: "Kechaning eng hayajonli lahzasi",
-    },
-    {
-      time: "19:30",
       title: "Bayram dasturxoni",
       note: "Milliy va Yevropa taomlari",
     },
     {
-      time: "21:00",
-      title: "Raqslar va tabriklar",
+      time: "20:00",
+      title: "Raqs",
       note: "Yaqinlarimiz bilan quvonch",
-    },
-    {
-      time: "23:00",
-      title: "To‘y torti",
-      note: "Shirin yakun va xotira suratlari",
     },
   ],
 

@@ -79,9 +79,11 @@ export default function Cover({ data, onOpen, onFinished }) {
           </div>
 
           {/* Eyebrow */}
-          <p className="absolute inset-x-0 top-[24.3%] text-center font-display text-[3.6cqw] font-medium tracking-[0.06em] text-[#eef2f6] [text-shadow:0_0.3cqw_1.2cqw_rgba(0,0,0,0.45)]">
-            {data.coverEyebrow}
-          </p>
+          {data.coverEyebrow ? (
+            <p className="absolute inset-x-0 top-[24.3%] text-center font-display text-[3.6cqw] font-medium tracking-[0.06em] text-[#eef2f6] [text-shadow:0_0.3cqw_1.2cqw_rgba(0,0,0,0.45)]">
+              {data.coverEyebrow}
+            </p>
+          ) : null}
 
           {/* Names */}
           <div className="absolute inset-x-[11%] top-[27.6%] flex items-baseline justify-center gap-[2cqw] whitespace-nowrap font-script text-[8cqw] leading-[1.3] text-[#eef2f6] [text-shadow:0_0.4cqw_1.6cqw_rgba(0,0,0,0.5)]">
