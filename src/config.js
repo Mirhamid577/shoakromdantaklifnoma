@@ -38,7 +38,7 @@ export const config = {
     },
     {
       time: "18:30",
-      title: "Kelin",
+      title: "Kirib kelish",
       note: "Jonli musiqa va iliq tabassumlar",
     },
     {
